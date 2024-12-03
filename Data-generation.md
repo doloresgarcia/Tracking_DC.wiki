@@ -1,2 +1,5 @@
-To generate data go to data_creation folder and use ```condor_background_CLD``` to generate CLD data with background, 'condor' to generate IDEA data and 'condor_CLD' for CLD data.
-The script 
+To generate data go to data_creation folder and use ```condor_background_CLD``` to generate CLD data with background, ```condor``` to generate IDEA data and ```condor_CLD``` for CLD data.
+The script ```script_create_dataset_train.sh``` calls the ```submit_jobs_train.py``` script to generate condor jobs. For IDEA it uses ```run_sequence_global_Z.sh ```. 
+The ```run_sequence_global_Z.sh ``` generates the data with Pythia or a gun depending on the config and runs detector propagation and digitization with the digitizer IDEA v0 (geometry IDEA_o1_v02). This needs to be updated to generate data with the v03.
+Then the ```.process_tree_global.py```. creates a flat tree with all the info needed for training. 
+A similar chain is available for CLD, CLD with background has a readme file as there is one additional step.
