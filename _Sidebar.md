@@ -1,9 +1,15 @@
-# My menu
-* [Home][home]
-* [Studies][studies]
-> * [CLD background][CLD_study_background]
-* [User manual][usermanual]
-> * [Data generation][Data_generation]
+
+.[Studies][studies]
+[%collapsible]
+====
+. link:./subitem1[CLD background][CLD_study_background]
+====
+.[User manual][usermanual]
+[%collapsible]
+====
+. link:./subitem3[Data generation][Data_generation]
+====
+
 
 [home]: https://github.com/doloresgarcia/Tracking_DC/wiki
 [studies]: https://github.com/doloresgarcia/Tracking_DC/wiki/Studies
