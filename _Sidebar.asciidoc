@@ -1,8 +1,8 @@
 
-.[Studies][studies]
+.[https://github.com/doloresgarcia/Tracking_DC/wiki/Studies[Studies]]
 [%collapsible]
 ====
-. link:./subitem1[CLD background][CLD_study_background]
+. link:./subitem1 https://github.com/doloresgarcia/Tracking_DC/wiki/CLD-background-studies[CLD background]
 ====
 .[User manual][usermanual]
 [%collapsible]
