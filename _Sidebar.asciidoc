@@ -9,6 +9,7 @@
 ====
 . https://github.com/doloresgarcia/Tracking_DC/wiki/Data-generation[Data generation]
 . https://github.com/doloresgarcia/Tracking_DC/wiki/Datasets[Datasets]
+. https://github.com/doloresgarcia/Tracking_DC/wiki/Training-and-evaluation-of-models[Training]
 ====
 
 
